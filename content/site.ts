@@ -78,7 +78,7 @@ const WEDDING_DATE = "January 31, 2027" // e.g. "June 5, 2027"
 const WEDDING_DAY = "Sunday" // 
 const TIMES = {
   entourageCall: "1:00 PM", // entourage assembly
-  guestArrival: "5:00 PM", // guests arrival / assembly (shown in Event Details + reminders)
+  guestArrival: "4:00 PM", // guests arrival / assembly (shown in Event Details + reminders)
   ceremony: "5:00 PM",
   reception: "5:30 PM", // start of program
 }
@@ -851,6 +851,15 @@ export const siteConfig = {
         icon: "guests" as TimelineIconName,
       },
       {
+        show: true,
+        time: "4:30 PM",
+        title: "Cocktail Passarounds",
+        description: "Refreshments passed around while guests settle in.",
+        location: "{reception}",
+        image: "/weddingtimeline/CockTailHour.png",
+        icon: "cocktail" as TimelineIconName,
+      },
+      {
         show: false,
         time: TIMES.ceremony, //TIMES.ceremony
         title: "Wedding Ceremony",
@@ -876,15 +885,6 @@ export const siteConfig = {
         location: "{ceremony}",
         image: "/weddingtimeline/PhotoSession.png",
         icon: "rings" as TimelineIconName,
-      },
-      {
-        show: false,
-        time: "6:30 PM",
-        title: "Cocktail Hour",
-        description: "Refreshments while we make our way to the reception.",
-        location: "{reception}",
-        image: "/weddingtimeline/CockTailHour.png",
-        icon: "cocktail" as TimelineIconName,
       },
       {
         show: false,
@@ -924,7 +924,7 @@ export const siteConfig = {
       },
       {
         show: true,
-        time: "9:30 PM",
+        time: "8:30 PM",
         title: "Closing Moments",
         description: "Thank you for celebrating with us!",
         location: "{reception}",
