@@ -828,6 +828,8 @@ export function Details() {
   const fillTimes = (text: string) =>
     text.split("{guestsTime}").join(ceremony.guestsTime).split("{ceremonyTime}").join(ceremony.time)
 
+  const displayTime = ceremony.guestsTime || ceremony.time
+
   const ceremonyVenue = `${ceremony.location}, ${ceremony.venue}`
   const receptionVenue = `${reception.location}, ${reception.venue}`
   const receptionMapsLink = reception.map || `https://maps.google.com/?q=${encodeURIComponent(receptionVenue)}`
@@ -905,10 +907,10 @@ export function Details() {
               venueAddress={ceremony.venue}
               day={ceremony.day}
               dateString={ceremony.date}
-              time={ceremony.time}
+              time={displayTime}
               arrivalTime={venues.combined.showArrival ? ceremony.guestsTime : undefined}
               schedule={[
-                { label: venues.combined.ceremonyLabel, time: ceremony.time },
+                { label: venues.combined.ceremonyLabel, time: displayTime },
                 ...(venues.combined.showReceptionTime
                   ? [{ label: venues.combined.receptionLabel, time: reception.time }]
                   : []),
@@ -934,7 +936,7 @@ export function Details() {
               venueAddress={ceremony.venue}
               day={ceremony.day}
               dateString={ceremony.date}
-              time={ceremony.time}
+              time={displayTime}
               arrivalTime={venues.ceremony.showArrival ? ceremony.guestsTime : undefined}
               venueSectionLabel={venues.ceremony.sectionLabel}
               mapsLink={ceremony.map}

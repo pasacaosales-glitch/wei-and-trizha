@@ -153,7 +153,7 @@ function CountdownUnit({ value, label }: CountdownUnitProps) {
 export function Countdown() {
   const siteConfig = useSiteConfig()
   const ceremonyDate = siteConfig.ceremony.date
-  const ceremonyTimeDisplay = siteConfig.ceremony.time
+  const ceremonyTimeDisplay = siteConfig.ceremony.guestsTime || siteConfig.ceremony.time
   const parsedDate = parseWeddingDate(ceremonyDate)
   const ceremonyMonth = parsedDate.month
   const ceremonyDayNumber = parsedDate.day

@@ -88,7 +88,7 @@ function useCeremonyCountdown() {
     const monthKey =
       parsedDate.month.charAt(0) + parsedDate.month.slice(1).toLowerCase()
     const monthNum = monthMap[monthKey] ?? "11"
-    const timeRaw = siteConfig.ceremony.time ?? siteConfig.wedding.time
+    const timeRaw = siteConfig.ceremony.guestsTime || siteConfig.ceremony.time || siteConfig.wedding.time
     const timeMatch = timeRaw.match(/(\d+):(\d+)\s*(AM|PM)/i)
 
     let hour = 9
@@ -114,6 +114,7 @@ function useCeremonyCountdown() {
   }, [
     siteConfig.ceremony.date,
     siteConfig.ceremony.time,
+    siteConfig.ceremony.guestsTime,
     siteConfig.wedding.date,
     siteConfig.wedding.time,
   ])
