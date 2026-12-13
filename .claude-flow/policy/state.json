@@ -45,10 +45,50 @@
         "policyHash": "sha256:00b63b2f746eb8b9095bbd5e1dbae4ddd74fd92a6740b72f59f4069fbfda4737"
       },
       "hash": "sha256:f7c37f4fc867989f60a78056869c371bdb9c4ee4b691227fac14b7477c8e4d3a"
+    },
+    {
+      "payload": {
+        "receiptId": "sha256:887b5bf828ed34ef3560f53930ce800cfc82afb18f1e3dee2a7a4533cb89d497",
+        "previousReceiptHash": "sha256:f7c37f4fc867989f60a78056869c371bdb9c4ee4b691227fac14b7477c8e4d3a",
+        "sequence": 1,
+        "issuedAt": 1796955604828,
+        "request": {
+          "identity": {
+            "id": "legacy-cli",
+            "type": "legacy"
+          },
+          "action": {
+            "type": "mcp.tool.call",
+            "resource": "hooks_intelligence_verified-ingest",
+            "tool": "hooks_intelligence_verified-ingest",
+            "server": "ruflo",
+            "network": false,
+            "destructive": false
+          },
+          "context": {
+            "metadata": {
+              "inputDigest": "sha256:b72ed13cb525af2592de7b88e763277fa14592edc468666510c59a8cf02dd505"
+            },
+            "now": 1796955604828
+          },
+          "requestId": "c65effa9-d6ba-45a4-afc1-477fec02c107"
+        },
+        "decision": {
+          "requestId": "c65effa9-d6ba-45a4-afc1-477fec02c107",
+          "outcome": "allowed",
+          "enforcedOutcome": "allowed",
+          "mode": "legacy",
+          "reason": "legacy-default-allow",
+          "matchedRules": [],
+          "obligations": []
+        },
+        "policyHash": "sha256:00b63b2f746eb8b9095bbd5e1dbae4ddd74fd92a6740b72f59f4069fbfda4737"
+      },
+      "hash": "sha256:0fc39e0ee0ce33a0fa050b2a004d42f49e344439704731d25909260d9eae2890"
     }
   ],
   "migratedAt": 1796953200077,
   "migratedFrom": "pre-ADR-324; capabilities=.swarm/memory.db",
-  "ledgerHead": "sha256:f7c37f4fc867989f60a78056869c371bdb9c4ee4b691227fac14b7477c8e4d3a",
-  "ledgerLength": 1
+  "ledgerLength": 2,
+  "ledgerHead": "sha256:0fc39e0ee0ce33a0fa050b2a004d42f49e344439704731d25909260d9eae2890"
 }

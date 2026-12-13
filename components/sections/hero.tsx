@@ -243,7 +243,7 @@ export function Hero() {
   )
 
   const ceremonyTimePhrase = formatCeremonyTimePhrase(
-    siteConfig.ceremony.time ?? siteConfig.wedding.time,
+    siteConfig.ceremony.guestsTime || siteConfig.ceremony.time || siteConfig.wedding.time,
   )
   const ceremonyName =
     siteConfig.ceremony.location || siteConfig.wedding.venue
